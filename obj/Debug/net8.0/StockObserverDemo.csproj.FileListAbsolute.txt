@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\StockObserverDemo\bin\Debug\net8.0\StockObserverDemo.exe
+C:\Users\user\Desktop\StockObserverDemo\bin\Debug\net8.0\StockObserverDemo.deps.json
+C:\Users\user\Desktop\StockObserverDemo\bin\Debug\net8.0\StockObserverDemo.runtimeconfig.json
+C:\Users\user\Desktop\StockObserverDemo\bin\Debug\net8.0\StockObserverDemo.dll
+C:\Users\user\Desktop\StockObserverDemo\bin\Debug\net8.0\StockObserverDemo.pdb
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\StockObserverDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\StockObserverDemo.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\StockObserverDemo.AssemblyInfo.cs
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\StockObserverDemo.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\StockObserverDemo.dll
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\refint\StockObserverDemo.dll
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\StockObserverDemo.pdb
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\StockObserverDemo.genruntimeconfig.cache
+C:\Users\user\Desktop\StockObserverDemo\obj\Debug\net8.0\ref\StockObserverDemo.dll
